@@ -1,0 +1,12 @@
+{
+  "name": "aether-voyager",
+  "version": "1.0.0",
+  "description": "A big-pixel magepunk airship over a sea of cloud whose arcane engine blazes while Claude works.",
+  "author": { "name": "dillydog580", "url": "https://github.com/dillydog580" },
+  "homepage": "https://github.com/dillydog580/aether-voyager",
+  "repository": "https://github.com/dillydog580/aether-voyager",
+  "license": "MIT",
+  "keywords": ["theme", "pixel-art", "backdrop", "airship"],
+  "icon": "./.claude-plugin/icon.png",
+  "types": "./types/index.d.ts"
+}

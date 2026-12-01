@@ -1,0 +1,14 @@
+{
+  "name": "aether-voyager",
+  "description": "Aether Voyager, a pixel-art airship theme for Claude Code.",
+  "owner": {
+    "name": "dillydog580"
+  },
+  "plugins": [
+    {
+      "name": "aether-voyager",
+      "source": "./",
+      "description": "A big-pixel magepunk airship over a sea of cloud whose arcane engine blazes while Claude works."
+    }
+  ]
+}
